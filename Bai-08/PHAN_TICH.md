@@ -5,7 +5,7 @@
 Mã hiện tại dùng `or`, trong khi yêu cầu là **mọi ký tự** đều phải hợp lệ, nên phải dùng `and`.
 
 | Lời gọi | Chuỗi | Giá trị trả về |
-|---|---|---|---|
+|---|---|---|
 | 1 | `"@B"` | `True` |
 | 2 | `"B"` | `True` |
 | 3 | `"A@"` | `True` |
